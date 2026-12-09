@@ -14,4 +14,14 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
+    <!-- Source: https://mvnrepository.com/artifact/net.datafaker/datafaker -->
+    <dependencies>
+    <dependency>
+        <groupId>net.datafaker</groupId>
+        <artifactId>datafaker</artifactId>
+        <version>2.5.4</version>
+        <scope>test</scope>
+    </dependency>
+    </dependencies>
+
 </project>
